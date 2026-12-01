@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.17
+
+- Home Assistant now retries camera setup when the bridge is temporarily unreachable during startup. A rejected API token opens the reauthentication flow.
+
 ## 1.3.16
 
 - Revert the extra post-live queries for VUID cameras added in 1.3.11; they did not bring video and are removed to restore the 1.3.10 command sequence.
